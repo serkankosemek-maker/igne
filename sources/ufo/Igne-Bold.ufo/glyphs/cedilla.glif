@@ -1,0 +1,49 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="cedilla" format="2">
+  <advance width="384"/>
+  <unicode hex="00B8"/>
+  <outline>
+    <contour>
+      <point x="76" y="-270" type="line"/>
+      <point x="96" y="-264" type="line"/>
+      <point x="128" y="-271" type="line"/>
+      <point x="160" y="-264" type="line"/>
+      <point x="192" y="-271" type="line"/>
+      <point x="224" y="-264" type="line"/>
+      <point x="244" y="-270" type="line"/>
+      <point x="268" y="-270" type="line"/>
+      <point x="292" y="-263" type="line"/>
+      <point x="312" y="-248" type="line"/>
+      <point x="331" y="-217" type="line"/>
+      <point x="335" y="-192" type="line"/>
+      <point x="327" y="-156" type="line"/>
+      <point x="303" y="-128" type="line"/>
+      <point x="327" y="-100" type="line"/>
+      <point x="335" y="-64" type="line"/>
+      <point x="331" y="-39" type="line"/>
+      <point x="312" y="-8" type="line"/>
+      <point x="292" y="7" type="line"/>
+      <point x="268" y="14" type="line"/>
+      <point x="244" y="14" type="line"/>
+      <point x="224" y="8" type="line"/>
+      <point x="192" y="15" type="line"/>
+      <point x="156" y="7" type="line"/>
+      <point x="128" y="-17" type="line"/>
+      <point x="114" y="-52" type="line"/>
+      <point x="117" y="-89" type="line"/>
+      <point x="130" y="-113" type="line"/>
+      <point x="96" y="-120" type="line"/>
+      <point x="76" y="-114" type="line"/>
+      <point x="52" y="-114" type="line"/>
+      <point x="28" y="-121" type="line"/>
+      <point x="8" y="-136" type="line"/>
+      <point x="-7" y="-156" type="line"/>
+      <point x="-14" y="-180" type="line"/>
+      <point x="-14" y="-204" type="line"/>
+      <point x="-7" y="-228" type="line"/>
+      <point x="8" y="-248" type="line"/>
+      <point x="28" y="-263" type="line"/>
+      <point x="52" y="-270" type="line"/>
+    </contour>
+  </outline>
+</glyph>

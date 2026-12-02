@@ -1,0 +1,5 @@
+sources:
+  - ufo/Igne-Bold.ufo
+  - ufo/Igne-Regular.ufo
+buildVariable: false
+buildOTF: false
